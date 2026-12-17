@@ -10,6 +10,7 @@ public:
 private:
     void new_symbol(const std::string& symbol);
     void next_symbol();
+    void readLine(std::string& line);
     int curr_line;
 };
 #endif
